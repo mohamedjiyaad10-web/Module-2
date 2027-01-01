@@ -12,12 +12,12 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 def result(a, b):
-    print("Modulo:", a % b)
+    print(a % b)
 
-x = int(input("Enter first number: "))
-y = int(input("Enter second number: "))
-result(x, y)
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
 
+result(a, b)
 ## Output
 <img width="560" height="212" alt="image" src="https://github.com/user-attachments/assets/4a6417f7-c562-4998-9796-f0c8a0ce896a" />
 
