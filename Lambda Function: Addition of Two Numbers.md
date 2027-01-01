@@ -14,6 +14,7 @@ num1 = int(input("Enter first number: "))
 num2 = int(input("Enter second number: "))
 
 f = lambda a, b: a + b
+
 print("Sum:", f(num1, num2))
 ## Output
 <img width="560" height="212" alt="image" src="https://github.com/user-attachments/assets/7686e436-940c-487c-a07a-544d60c3058a" />
